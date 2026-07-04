@@ -23,7 +23,7 @@ export default function Calculator(){
                     setDisplay(String(Number(result) - Number(display)));
                     break;
                 case "/":
-                    setDisplay(String(Number(result) / Number(display)));
+                    setDisplay(String(Number(Number(result) / Number(display)).toFixed(3)));
                     break;
                 case "*":
                     setDisplay(String(Number(result) * Number(display)));
